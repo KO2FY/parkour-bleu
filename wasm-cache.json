@@ -1,0 +1,18 @@
+[
+  {"url": "Engine/Config/StagedBuild_ParkourBleu.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471", "br": 0},
+  {"url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72", "br": 0},
+  {"url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 826331, "sha1": "2e02bdb16b7ea9e585a88399788e35a4a424f414", "br": 0, "tier": "deferred", "parts": [{"url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin.0.bin", "size": 826331, "sha1": "b3d0651de302b06f04a744e0e26b98067b2bf8c4"}]},
+  {"url": "ParkourBleu/Binaries/Wasm/ParkourBleu-Wasm-Shipping.js", "size": 278311, "sha1": "503cae4b37be4fd11c944ca1969c0365df5f48d5", "br": 0},
+  {"url": "ParkourBleu/Binaries/Wasm/ParkourBleu-Wasm-Shipping.wasm", "size": 76047169, "sha1": "529eb503ad70d48979dafba73ab2a2c6d1b33e36", "br": 0, "code": "1c71c11b0473b0ee39a69ecf925a6b6858a2fe18", "parts": [{"url": "ParkourBleu/Binaries/Wasm/ParkourBleu-Wasm-Shipping.wasm.0.bin", "size": 50331648, "sha1": "57eca2467575a98a1fe6064379bbdea0990fb48f"}, {"url": "ParkourBleu/Binaries/Wasm/ParkourBleu-Wasm-Shipping.wasm.1.bin", "size": 25715521, "sha1": "d1cf33c29d11ad4fce9af797e9fff25162b79bad"}]},
+  {"url": "ParkourBleu/Content/Paks/ParkourBleu-Wasm.pak", "size": 2780526, "sha1": "14facca3eb99a6194d1c70de914aaef3a0df70b2", "br": 0, "parts": [{"url": "ParkourBleu/Content/Paks/ParkourBleu-Wasm.pak.0.bin", "size": 2780526, "sha1": "3bd88158052feb94bdcd2648d8ccbd2f118f3160"}]},
+  {"url": "ParkourBleu/Content/Paks/ParkourBleu-Wasm.ucas", "size": 13763696, "sha1": "3c5066fc10daf328ac0a299262a3295726ac844f", "br": 0},
+  {"url": "ParkourBleu/Content/Paks/ParkourBleu-Wasm.utoc", "size": 55805, "sha1": "259ff20506f0f31d242b14ae7f802cdde9a529f6", "br": 0},
+  {"url": "ParkourBleu/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff", "br": 0},
+  {"url": "ParkourBleu/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313", "br": 0},
+  {"url": "ParkourBleu/Content/PipelinePrewarm-SF_WEBGPU_ES3_1.jsonl", "size": 22663, "sha1": "d277db4d82eef2a9a2bc555104e312f32ca719d2", "br": 0, "tier": "forward"},
+  {"url": "ParkourBleu/Content/PipelinePrewarm-SF_WEBGPU_ES3_1_DEFERRED.jsonl", "size": 26732, "sha1": "19a36311813056841218d3d9f8e894f80984febb", "br": 0, "tier": "deferred"},
+  {"url": "ParkourBleu/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5585541, "sha1": "a6411a1c5000d69b50ae2cc24106ec88dfc8d655", "br": 0, "tier": "deferred", "parts": [{"url": "ParkourBleu/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode.0.bin", "size": 5585541, "sha1": "929a2dc06be6deaa83e0ddd59c2f7b0b0267b193"}]},
+  {"url": "ParkourBleu/Content/ShaderArchive-ParkourBleu-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 2331436, "sha1": "dac79033bdb30fa85921294e1deb373b2a1f7ae2", "br": 0, "tier": "deferred", "parts": [{"url": "ParkourBleu/Content/ShaderArchive-ParkourBleu-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode.0.bin", "size": 2331436, "sha1": "3fa4cc4629adbd3989866a326c03f485d50cb3dd"}]},
+  {"url": "ParkourBleu/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 22676, "sha1": "68c7554ccd97abcc8f2ee6ad673eb8fb6afc11c7", "br": 0, "tier": "deferred"},
+  {"url": "ParkourBleu/Content/ShaderTypeInfo-ParkourBleu-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 9404, "sha1": "391ce8affe7b7264f69e9c13bc192168693627a7", "br": 0, "tier": "deferred"}
+]
